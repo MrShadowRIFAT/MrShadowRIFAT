@@ -78,10 +78,8 @@ Scalable Websites • eCommerce Systems • Custom Web Applications • Infrastr
 
 <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MrShadowRIFAT/MrShadowRIFAT/output/pacman-contribution-graph-dark.svg"> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MrShadowRIFAT/MrShadowRIFAT/output/pacman-contribution-graph.svg"> <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/MrShadowRIFAT/MrShadowRIFAT/output/pacman-contribution-graph.svg"> </picture>
 
-<br>
-
 <p align="center">
-  <img src="https://ghstats.dev/api/sparkline?username=MrShadowRIFAT&days=30&width=320&height=80&hide_border=true" alt="Contribution Sparkline" />
+  <img src="./profile/streak.svg" alt="GitHub Streak">
 </p>
 
 <p align="center">
